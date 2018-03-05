@@ -1,4 +1,4 @@
-## WHAT ARE COLLECTIONS?
+## WHAT ARE COLLECTIONS?<img style="float: right;" src="/images/collections.png">
 All completed art assets live in the Project, which is just a reflection of the source files as they appear on your hard drive (creatively, in the 'Art' folder). Since a large portion of the game is randomly generated, these files have to be randomly loaded multiple times.
 Collections make this more efficient for several reasons:
 * All instances of a type of asset (ie, Avatars, Background, Map Tiles, etc) point to a single collection, rather than having them scattered across the project
