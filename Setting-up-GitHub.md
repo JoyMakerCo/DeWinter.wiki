@@ -1,7 +1,7 @@
 ## WHY ARE WE BOTHERING WITH GITHUB?
 GitHub is a site that hosts repositories that use a Version Control system called Git. Version Control is a project management system that stores not only the project and all associated files, but the entire history of changes to the project as well. This allows a team to work synchronously, and provides a way to roll back the project to an earlier version if needed. It also gives every team member a way to have a copy of the same up-to-date state of the project.
 
-Yeah, it's really easy to pass files through DMs in Slack or e-mail, but that means only the people who sent and received the file have it. You could send those files to everybody, but then everybody has to make the same changes to the project simultaneously. When a project on a repository is continuously updated by every team member, there's no duplicated effort, and everyone has access to the final product of the cumulative effort of the entire team.
+Yeah, it's really easy to pass files through DMs in Slack or e-mail, but that means only the people who sent and received the file will have them. You could send those files to everybody, but then everybody has to make the same changes to the project simultaneously. When a project on a repository is continuously updated by every team member, there's no duplicated effort, and everyone has access to the final product of the cumulative effort of the entire team.
 
 GitHub is the weapon of choice for our team's purposes. There's other options, like SVN and Perforce. GitHub was chosen because A) It's free, B) it has a massive user community and support base, and C) there's a plethora of tools that expand its capabilities or make it easier to use.
 
