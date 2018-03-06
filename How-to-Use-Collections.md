@@ -19,7 +19,7 @@ Once they have been placed into the Art folder, find the collection that you wan
 
 [[/images/collections.png]]
 
-The Inspector on the right-hand side of the screen will display the list of assets already in the collection. In order to add a new item to the end of the list, find the 'Size' field at the top of the list, and increase the value by 1.
+The Inspector window will display the list of assets already in the collection. In order to add a new item to the end of the list, find the 'Size' field at the top of the list, and increase the value by 1.
 
 [[/images/size.png]]
 
