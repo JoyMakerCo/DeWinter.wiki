@@ -1,17 +1,33 @@
-## WHAT ARE COLLECTIONS?<img style="float:right" src="/images/collections.png"/>
-All completed art assets live in the Project, which is just a reflection of the source files as they appear on your hard drive (creatively, in the 'Art' folder). Since a large portion of the game is randomly generated, these files have to be randomly loaded multiple times.
+## WHAT ARE COLLECTIONS?
+
+[[/images/collection.png]]
+
+All completed art assets live in the Project, which is a reflection of the project files as on your hard drive (creatively, in the 'Art' folder). Since a large portion of the game is randomly generated, these files have to be randomly loaded multiple times.
 Collections make this more efficient for several reasons:
+
 * All instances of a type of asset (ie, Avatars, Background, Map Tiles, etc) point to a single collection, rather than having them scattered across the project
 * Modifying assets in a collection affects that asset in every context it is used
 * Adding an asset to a collection makes that asset immediately available everywhere that type of asset is used
 * It's way more memory efficient
 
 ## HOW TO USE COLLECTIONS
-* Collections rely on art assets that are already in the project. Once they have been placed into the Art folder, find the collection that you want to add the asset to in the 'Collections' folder and select it.
-* The Inspector on the right-hand side of the screen will display the list of assets already in the collection. In order to add a new item to the end of the list, find the 'Size' field at the top of the list, and increase the value by 1.
+Collections rely on art assets that are already in the project.
+
+[[/images/carriage.png]]
+
+Once they have been placed into the Art folder, find the collection that you want to add the asset to in the 'Collections' folder and select it.
+
+[[/images/collections.png]]
+
+The Inspector on the right-hand side of the screen will display the list of assets already in the collection. In order to add a new item to the end of the list, find the 'Size' field at the top of the list, and increase the value by 1.
+
+[[/images/size.png]]
+
 * At the bottom of the list is a duplicate of the second to last item. This is the new item, even though it looks like something that already exists.
 * There will be an ID field that you can use to give your asset a unique identifier in the list. You can call it whatever you want, just make sure naming conventions are consistent. Ideally these IDs are all lowercase, all one word, and unique.
 * Underneath the ID field will be a place to put your asset (it will be labeled 'Sprite' or 'Prefab' or something describing the type of asset). Find the asset in the art folder under "Project," and drag the asset into this field.
+
+[[/images/addToCollection.png]]
 
 ## SPECIAL CASES
 AvatarCollection and RoomColorConfig function a little differently, but the gist is the same.
