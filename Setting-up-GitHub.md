@@ -23,4 +23,5 @@ GitHub is the weapon of choice for our team's purposes. There's other options, l
 
 ## SO NOW I CAN OPEN THE PROJECT, RIGHT?
 We're going to be doing all of our work in Unity. We update our version of Unity as a team at the end of every month (after our monthly meetings), so you're safe to download the latest version of Unity at https://unity3d.com/get-unity/update.
+
 Once that's installed, open Unity, and when you're prompted to Start a new Project or open an existing one, you can Open the project where you cloned it from GitHub. Navigate into the folder that you created. You don't need to select a specific file, just hit Open.
