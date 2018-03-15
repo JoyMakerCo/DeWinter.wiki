@@ -13,9 +13,14 @@ GitHub is the weapon of choice for our team's purposes. There's other options, l
 
 ## HOW DO I DOWNLOAD THE PROJECT?
 1. Download [SourceTree.](https://www.sourcetreeapp.com/) You can do this while we're adding you to the project.
-2. Open SourceTree and select File->New...
-3. Select Clone from URL... from the list.
-4. Enter https://github.com/JoyMakerCo/DeWinter.git as the URL.
-5. Click the ... button and navigate to where you want the project to live on your computer.
-6. Name the folder that will contain your project.
-7. Click on Clone. This will download the project files to your computer at the directory you specified.
+2. Setup SourceTree with the e-mail address you used to setup your account in GitHub.
+3. For 'Authentication,' use "https."
+4. You will see an empty list of repositories. You will be able to make a new one by choosing New…->Clone from URL.
+5. Enter https://github.com/JoyMakerCo/DeWinter.git as the URL.
+6. Click the ... button and navigate to where you want the project to live on your computer.
+7. Name the folder that will contain your project.
+8. Click on Clone. This will download the project files to your computer at the directory you specified.
+
+## SO NOW I CAN OPEN THE PROJECT, RIGHT?
+We're going to be doing all of our work in Unity. We update our version of Unity as a team at the end of every month (after our monthly meetings), so you're safe to download the latest version of Unity at https://unity3d.com/get-unity/update.
+Once that's installed, open Unity, and when you're prompted to Start a new Project or open an existing one, you can Open the project where you cloned it from GitHub. Navigate into the folder that you created. You don't need to select a specific file, just hit Open.
